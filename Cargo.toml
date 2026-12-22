@@ -1,6 +1,6 @@
 [package]
 name = "allnodes-xdp"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 rust-version = "1.93"
 # The library is Apache-2.0. The prebuilt dispatcher object it embeds is GPL-2.0, with
@@ -29,7 +29,7 @@ anza-quinn = ["dep:anza-quinn"]
 testing = []
 
 [dependencies]
-anza-quinn = { version = ">=0.11.12-issue2860.1, <0.12", default-features = false, optional = true }
+anza-quinn = { version = "4.5.1-1", default-features = false, optional = true }
 arc-swap = "1"
 bytes = "1.9"
 crossbeam-channel = "0.5"
